@@ -1,1 +1,8 @@
-# -guess_the_number_game
+# guess_the_number_game
+
+Мини-игра где нужно отгадать заданное компьтером число от 1-10 за 3 попытки
+
+## Установка
+```bash
+git clone https://github.com/ваш-репозиторий.git
+cd ваш-репозиторий
